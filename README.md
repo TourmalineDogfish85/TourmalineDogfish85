@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey, I'm TourmalineDogfish85
 
-<!--
-**TourmalineDogfish85/TourmalineDogfish85** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer · Tinkering with Linux
 
-Here are some ideas to get you started:
+> Sup! Software developer — synths & surfing 🧠
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+TypeScript & Next.js, Java, Zig, Java & Kotlin, TypeScript & Node.js, JavaScript & React, OCaml.
+
+**What do you do?**
+I'm a freelance developer. Keep calm and refactor. Based in Cambridge, UK.
+
+**What are you interested in?**
+Mostly automation, side projects and web performance.
